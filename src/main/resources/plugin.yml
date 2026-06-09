@@ -1,0 +1,18 @@
+name: CTWPlugin
+version: '1.0-SNAPSHOT'
+main: net.zailenz.ctwPlugin.CTWPlugin
+api-version: '1.21'
+authors: [ ZailenZ ]
+description: Plugin complemento de CTW
+
+commands:
+  ctw:
+    description: Comando principal de Capture The Wool
+    usage: /ctw <set|info|start|stop>
+    aliases: [ capturethewool ]
+    permission: ctw.admin
+
+permissions:
+  ctw.admin:
+    description: Acceso a todos los comandos de CTW
+    default: op
